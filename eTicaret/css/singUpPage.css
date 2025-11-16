@@ -1,0 +1,70 @@
+/* Sayfa genel ayarları */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* yatay ortala */
+  align-items: center;     /* dikey ortala */
+}
+/* Login kutusu */
+.sing {
+  width: 320px;
+  padding: 30px 25px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+/* Başlık */
+.sing h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 22px;
+  color: #333;
+}
+
+/* Label’lar */
+.sing label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Input alanları */
+.sing input[type="text"],
+.sing input[type="email"],
+.sing input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 14px;
+
+}
+
+/* Giriş butonu */
+.sing button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  background: #4CAF50;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.sing button:hover {
+  background: #45a049;
+}

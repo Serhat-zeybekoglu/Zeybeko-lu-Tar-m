@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hesabım</title>
+  <link rel="stylesheet" href="../css/hesabim.css">
+</head>
+<body>
+  <div class="account-container">
+    <h1>Hesabım</h1>
+
+    <section class="info-section">
+      <h2>Kişisel Bilgiler</h2>
+      <div class="info-row">
+        <label>Ad:</label>
+        <span id="userName">Süleyman</span>
+        <button class="edit-btn" onclick="editField('userName')">Düzenle</button>
+      </div>
+      <div class="info-row">
+        <label>Soyad:</label>
+        <span id="userSurname">Zeybekoğlu</span>
+        <button class="edit-btn" onclick="editField('userSurname')">Düzenle</button>
+      </div>
+      <div class="info-row">
+        <label>E-posta:</label>
+        <span id="userEmail">ornek@mail.com</span>
+        <button class="edit-btn" onclick="editField('userEmail')">Düzenle</button>
+      </div>
+      <div class="info-row">
+        <label>Telefon:</label>
+        <span id="userPhone">+90 555 555 55 55</span>
+        <button class="edit-btn" onclick="editField('userPhone')">Düzenle</button>
+      </div>
+    </section>
+
+    <section class="address-section">
+      <h2>Adres Bilgisi</h2>
+      <div class="info-row">
+        <label>Adres:</label>
+        <span id="userAddress">İzmir, Türkiye</span>
+        <button class="edit-btn" onclick="editField('userAddress')">Düzenle</button>
+      </div>
+    </section>
+
+    <section class="password-section">
+      <h2>Şifre Değiştir</h2>
+      <div class="password-form">
+        <input type="password" id="oldPassword" placeholder="Eski şifreniz">
+        <input type="password" id="newPassword" placeholder="Yeni şifre">
+        <input type="password" id="confirmPassword" placeholder="Yeni şifre (tekrar)">
+        <button class="save-btn" onclick="changePassword()">Şifreyi Güncelle</button>
+        <button class="save-btn"onclick="logout()">Çıkış Yap</button>
+      </div>
+    </section>
+ 
+  </div>
+
+  <script src="../js/hesabim.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

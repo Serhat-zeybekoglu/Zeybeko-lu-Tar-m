@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/loginPage.css">
+</head>
+<body>
+  <div class="logo-container">
+    <button class="geri-btn" onclick="history.back()">
+      <img src="../img/geriTus.png" alt="geri">
+    </button>
+  </div>
+
+  <div class="login">
+    <h2>Giriş Yap</h2>
+
+    <label for="email">E-posta</label>
+    <input type="text" id="email" placeholder="E-postanızı girin">
+
+    <label for="password">Şifre</label>
+    <input type="password" id="password" placeholder="Şifrenizi girin">
+
+    <label style="cursor: pointer;" onclick="goToPage('../html/forgetPassword.html')">Şifremi Unuttum</label>
+
+    <p id="loginMessage"></p>
+
+    <button id="loginBtn" onclick="loginUser()">Giriş</button>
+    <button onclick="goToPage('../html/singUpPage.html')">Kayıt ol</button>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

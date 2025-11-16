@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sepetim</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/sepet.css">
+</head>
+<body>
+  <h1>Sepetim</h1>
+
+    <div class="left-section">
+        <button class="geri-btn" onclick="history.back()">
+            <img src="../img/geriTus.png" alt="geri">
+        </button>
+    </div>
+
+  <div class="cart-container">
+    <table id="cartTable">
+      <thead>
+        <tr>
+          <th>Ürün</th>
+          <th>Fiyat</th>
+          <th>Adet</th>
+          <th>Toplam</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="cartItems"></tbody>
+    </table>
+
+    <div class="cart-summary">
+      <h3>Genel Toplam: <span id="cartTotal">0₺</span></h3>
+      <button onclick="clearCart()">Sepeti Boşalt</button>
+      <button id="checkoutBtn">Satın Al</button>
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/sepet.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login Page</title>
+
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/singUpPage.css">
+
+
+    </head>
+    <body>
+        <div class="logo-container">
+            <button class="geri-btn" onclick="history.back()">
+                <img src="../img/geriTus.png" alt="geri">
+            </button>
+    
+        </div>    
+        <div class="sing">
+            <h2>Giriş Yap</h2>
+
+            <label for="e-posta">e-posta</label>
+            <input type="email" id="e-posta" placeholder="e- postanızı girin">
+
+            <label for="password">Şifre</label>
+            <input type="password" id="password" placeholder="Şifre oluşturun">
+            <input type="password" id="rPassword" placeholder="Şifreyi tekrar girin">            
+
+            <label for ="adres">Adres</label>
+            <input type="text" id="address" placeholder="Adresinizi girin">
+
+            <button id="loginBtn">Kaydol</button>
+
+        </div>
+        <script src="../js/main.js"></script>
+        <script src="../js/singUpPage.js"></script>
+    </body>
+</html>

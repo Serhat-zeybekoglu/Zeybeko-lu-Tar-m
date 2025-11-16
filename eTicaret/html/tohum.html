@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tohum</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/tohum.css"> 
+    
+    <script src="../js/main.js" defer></script>
+    <script src="../js/tohum.js" defer></script>
+</head>
+<body>
+    <!-- Geri butonu && Sepet butonu-->
+    <div class="logo-container">
+        <div class="left-section">
+            <button class="geri-btn" onclick="history.back()">
+                <img src="../img/geriTus.png" alt="geri">
+            </button>
+        </div>
+        <button class="sepetBtn" onclick="goToPage('../html/sepet.html')">
+            <img src="../img/sepet.png" alt="sepet" class="sepet">
+        </button>
+    </div>
+
+    <h1>Tohumlar</h1>
+
+    <!-- Ürünlerin ekleneceği container -->
+    <div class="product-container" id="product-list"></div>
+
+</body>
+</html>

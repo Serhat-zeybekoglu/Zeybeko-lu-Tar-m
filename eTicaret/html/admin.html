@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Paneli</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Paneli</h1>
+  </header>
+  <button onclick="logout()">Çıkış Yap</button>
+  <main class="dashboard">
+    <section class="stats">
+      <h2>Grafik</h2>
+      <canvas id="statsChart"></canvas>
+      <ul>
+        <li>Siteye Ziyaret Sayısı</li>
+        <li>Kategorilere Göre Ürün Sayısı</li>
+        <li>Satılan Ürün Kategorilerine Göre Sayı</li>
+      </ul>
+    </section>
+
+    <section class="orders">
+      <div class="pending">
+        <h3>Onay Bekleyen Siparişler</h3>
+        <button onclick="approveOrder()">Onayla</button>
+      </div>
+
+      <div class="preparing">
+        <h3>Hazırlanacak Siparişler</h3>
+        <div id="preparingList"></div>
+      </div>
+
+      <div class="shipped">
+        <h3>Gönderilen Siparişler</h3>
+        <div id="shippedList"></div>
+      </div>
+    </section>
+  </main>
+
+  <section class="product-management">
+    <h2>Ürün Yönetimi</h2>
+
+    <div class="product-buttons">
+      <button id="addBtn">Ürün Ekle</button>
+      <button id="deleteBtn">Ürün Sil</button>
+      <button id="updateBtn">Ürün Güncelle</button>
+    </div>
+
+    <!-- Ürün ekleme formu -->
+    <form id="addForm" class="hidden">
+      <h3>Yeni Ürün Ekle</h3>
+      <input type="text" id="productName" placeholder="Ürün adı" required>
+      <input type="number" id="productPrice" placeholder="Fiyat" required>
+      <button type="submit">Ekle</button>
+    </form>
+
+    <!-- Ürün silme formu -->
+    <form id="deleteForm" class="hidden">
+      <h3>Ürün Sil</h3>
+      <input type="text" id="deleteId" placeholder="Ürün ID" required>
+      <button type="submit">Sil</button>
+    </form>
+
+    <!-- Ürün güncelleme formu -->
+    <form id="updateForm" class="hidden">
+      <h3>Ürün Güncelle</h3>
+      <input type="text" id="updateId" placeholder="Ürün ID" required>
+      <input type="text" id="updateName" placeholder="Yeni ürün adı">
+      <input type="number" id="updatePrice" placeholder="Yeni fiyat">
+      <button type="submit">Güncelle</button>
+    </form>
+
+    <ul id="productList"></ul>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../js/admin.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

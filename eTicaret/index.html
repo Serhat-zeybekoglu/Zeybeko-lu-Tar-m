@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZEYBEKOĞLU TARIM</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo-container">
+            <div class="left-section">
+                <img src="img/logo.jpeg" alt="logo" class="logo">
+                <h1 class="shop-name">ZEYBEKOĞLU TARIM</h1>
+            </div>
+            <div class="right-section">
+                <!-- Giriş / Hesabım butonu -->
+                <button id="authBtn" class="loginBtn">Giriş</button>
+
+                <!-- Sepet butonu -->
+                <button class="sepetBtn" onclick="goToPage('html/sepet.html')">
+                    <img src="img/sepet.png" alt="sepet" class="sepet">
+                </button>
+            </div>
+        </div>
+
+        <div class="category-buton">
+            <button class="category" onclick="goToPage('html/gubre.html')">GÜBRE</button>
+            <button class="category" onclick="goToPage('html/tohum.html')">TOHUM</button>
+            <button class="category" onclick="goToPage('html/hirdavat.html')">HIRDAVAT</button>
+            <button class="category" onclick="goToPage('html/makina.html')">MAKİNA</button>
+        </div>
+    </div>
+
+    <h1>Kampanyalar</h1>
+    <div class="product-container" id="product-list"></div>
+    
+    <script src="js/main.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

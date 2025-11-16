@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ödeme Sayfası</title>
+
+  <!-- CSS bağlantısı -->
+  <link rel="stylesheet" href="../css/odeme.css">
+</head>
+<body>
+
+    
+  <div class="payment-container">
+    <h2>Ödeme Bilgileri</h2>
+
+    <div class="product-summary">
+      <p><strong>Ürün:</strong> Organik Gübre 25kg</p>
+      <p><strong>Fiyat:</strong> 120.00 ₺</p>
+      <p><strong>Kargo:</strong> Ücretsiz</p>
+    </div>
+
+    <form id="paymentForm">
+      <div class="form-group">
+        <label for="cardHolderName">Kart Sahibi</label>
+        <input type="text" id="cardHolderName" required>
+      </div>
+
+      <div class="form-group">
+        <label for="cardNumber">Kart Numarası</label>
+        <input type="text" id="cardNumber" maxlength="16" required>
+      </div>
+
+      <div class="form-group">
+        <label>Son Kullanma Tarihi</label>
+        <div class="expire-group">
+          <input type="text" id="expireMonth" placeholder="AA" maxlength="2" required>
+          <input type="text" id="expireYear" placeholder="YY" maxlength="2" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="cvc">CVC</label>
+        <input type="text" id="cvc" maxlength="3" required>
+      </div>
+
+      <button type="submit">Ödemeyi Tamamla</button>
+    </form>
+
+    <p class="note">Şu anda test modundasınız. Gerçek ödeme yapılmayacak.</p>
+  </div>
+
+  <!-- JS bağlantısı -->
+  <script src="../js/odeme.js"></script>
+</body>
+</html>
